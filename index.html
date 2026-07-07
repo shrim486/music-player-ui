@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player UI</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"/>
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fa-solid fa-music"></i>
+            <span>MusicHub</span>
+        </div>
+
+        <nav>
+            <a href="#"><i class="fa-solid fa-house"></i> Home</a>
+            <a href="#"><i class="fa-solid fa-compass"></i> Discover</a>
+            <a href="#"><i class="fa-solid fa-magnifying-glass"></i> Search</a>
+            <a href="#"><i class="fa-solid fa-book"></i> Library</a>
+            <a href="#"><i class="fa-solid fa-heart"></i> Favorites</a>
+        </nav>
+
+    </aside>
+
+    <!-- Main -->
+
+    <main class="main">
+
+        <header>
+
+            <div class="buttons">
+                <button><i class="fa-solid fa-chevron-left"></i></button>
+                <button><i class="fa-solid fa-chevron-right"></i></button>
+            </div>
+
+            <div class="profile">
+                <button class="premium">Upgrade</button>
+                <img src="https://i.pravatar.cc/45" alt="">
+            </div>
+
+        </header>
+
+        <h1>Good Evening 👋</h1>
+
+        <h2>Trending Playlists</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://picsum.photos/250?1">
+                <h3>Daily Mix</h3>
+                <p>Fresh hits for coding sessions.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/250?2">
+                <h3>Focus Beats</h3>
+                <p>Instrumental music for productivity.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/250?3">
+                <h3>Night Drive</h3>
+                <p>Perfect late-night vibes.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/250?4">
+                <h3>Pop Essentials</h3>
+                <p>Trending worldwide.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/250?5">
+                <h3>Acoustic</h3>
+                <p>Relax and unwind.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://picsum.photos/250?6">
+                <h3>Workout</h3>
+                <p>High energy motivation.</p>
+            </div>
+
+        </div>
+
+    </main>
+
+</div>
+
+<!-- Bottom Player -->
+
+<footer class="player">
+
+    <div class="song">
+
+        <img src="https://picsum.photos/70">
+
+        <div>
+            <h4>Dream Waves</h4>
+            <p>Unknown Artist</p>
+        </div>
+
+    </div>
+
+    <div class="controls">
+
+        <i class="fa-solid fa-backward"></i>
+        <i class="fa-solid fa-circle-play play"></i>
+        <i class="fa-solid fa-forward"></i>
+
+        <input type="range">
+
+    </div>
+
+    <div class="volume">
+
+        <i class="fa-solid fa-volume-high"></i>
+
+        <input type="range">
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
